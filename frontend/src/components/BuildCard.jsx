@@ -6,15 +6,15 @@ function BuildCard({ build }) {
 
   useEffect(() => {
     const favorites = JSON.parse(localStorage.getItem('favoriteBuild')) || [];
-    const isMovieFavorite = favorites.some(fav => fav.id === build.name);
-    setIsFavorite(isMovieFavorite);
+    const isBuildFavorite = favorites.some(fav => fav.name === build.name);
+    setIsFavorite(isBuildFavorite);
   }, [build.id]);
 
   const toggleFavorite = () => {
     const favorites = JSON.parse(localStorage.getItem('favoriteBuild')) || [];
     
     if (isFavorite) {
-      const updatedFavorites = favorites.filter(fav => fav.id !== build.name);
+      const updatedFavorites = favorites.filter(fav => fav.name !== build.name);
       localStorage.setItem('favoriteBuild', JSON.stringify(updatedFavorites));
       setIsFavorite(false);
     } else {
