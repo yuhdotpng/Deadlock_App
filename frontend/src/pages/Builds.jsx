@@ -1,4 +1,4 @@
-import BuildCard from "../components/BuildCard";
+import BuildGrid from "../components/BuildGrid";
 const builds = [
     {
         name: 'Carry Victor',
@@ -153,13 +153,9 @@ function BuildsPage() {
     return (
     <main className="main-content">
         <section className="builds-section">
-            <div className="builds-grid">
-              {builds.map((build) => (
-          <BuildCard key={build.name} build={build} />
-        ))}
-            </div>
-          
+            <BuildGrid builds = {builds}></BuildGrid>
         </section>
+        <p>Disclaimer: Items used in builds are the late stage versions of these builds</p>
       </main>
   );
 }
