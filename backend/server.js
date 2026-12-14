@@ -274,7 +274,7 @@ const characters = [
           tag3: 'One Shot Kill'
         },
         {
-          name: 'Vindicta',
+          name: 'Violet',
           image: 'https://cdn.deadlock.wiki/thumb/Violet_card.png/150px-Violet_card.png',
           tag1: 'Ambitious',
           tag2: 'Nimble',
@@ -1099,7 +1099,7 @@ const items = [
         },
         {
           name: 'Bullet Lifesteal',
-          image: 'https://cdn.deadlock.wiki/thumb/Bullet_Lifesteal.png/144px-Bullet_Lifesteal.png',
+          image: 'https://cdn.deadlock.wiki/thumb/Bullet_Lifesteal_%28item%29.png/144px-Bullet_Lifesteal_%28item%29.png',
           price: 1600,
           type: 'Vitality',
           info: 'https://deadlock.wiki/Bullet_Lifesteal_(item)'
@@ -1169,7 +1169,7 @@ const items = [
         },
         {
           name: 'Spirit Lifesteal',
-          image: 'https://cdn.deadlock.wiki/thumb/Spirit_Lifesteal.png/144px-Spirit_Lifesteal.png',
+          image: 'https://cdn.deadlock.wiki/thumb/Spirit_Lifesteal_%28item%29.png/144px-Spirit_Lifesteal_%28item%29.png',
           price: 1600,
           type: 'Vitality',
           info: 'https://deadlock.wiki/Spirit_Lifesteal_(item)'
