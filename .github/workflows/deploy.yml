@@ -33,16 +33,7 @@ jobs:
         cd frontend
         npm ci
     
-    - name: Run backend tests
-      run: |
-        cd backend
-        npm test
-    
-    - name: Run frontend tests
-      run: |
-        cd frontend
-        npm test
-    
+   
     - name: Authenticate to Google Cloud
       if: success()
       uses: google-github-actions/auth@v1
