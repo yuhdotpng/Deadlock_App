@@ -1,0 +1,88 @@
+
+.build-card {
+  background: #C8BDA7;
+  border-radius: 8px;
+  border: 1px solid #504A43;
+  padding: 20px;
+  transition: box-shadow 0.2s;
+
+}
+
+.build-card:hover {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.build-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  
+}
+
+.build-name {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: #504A43;
+  margin-right: 12px;
+  
+}
+
+.build-name a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.build-name a:hover {
+  color: #428568;
+}
+
+
+.charName {
+    color: #504A43;
+    font-size: 0.875rem;
+    line-height: 1.5;
+    margin-bottom: 16px;
+    font-weight: 1000;
+}
+
+.build-items {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  font-size: 0.75rem;
+  color: #504A43;
+}
+
+img{ 
+    width: 90%;
+}
+span img {
+    width:50px;
+    float: left;
+    padding: 5px
+}
+
+.favorite-button{
+    width: 85%;
+    font-size: 20px;
+    margin-top: 50%;
+    color: #94f9d9;
+    background-color: #504A43;
+     border: 2px solid #555;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.3s;
+}
+
+.favorite-button:hover {
+  background-color: #94f9d9;
+  border-color: #94f9d9;
+  color: #504A43
+}
+
+.favorite-button.favorited {
+  background-color: #94f9d9;
+  border-color: #94f9d9;
+  color: #504A43
+}
