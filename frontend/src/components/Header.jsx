@@ -11,6 +11,7 @@ function Header() {
         <nav className="nav-links">
           <Link to="/" className="nav-link">Characters</Link>
           <Link to="/items" className="nav-link">Items</Link>
+          <Link to="/builds" className="nav-link">Builds</Link>
         </nav>
       </div>
     </header>

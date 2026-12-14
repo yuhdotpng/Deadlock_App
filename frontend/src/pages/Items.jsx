@@ -37,7 +37,7 @@ function ItemPage() {
           ) : (
             <div className="items-grid">
               {items.map((item) => (
-                <ItemCard
+                <ItemCard key = {item.name}
                     name = {item.name}
                     image = {item.image}
                     price= {item.price}

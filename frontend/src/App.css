@@ -58,8 +58,23 @@
   .characters-grid {
     grid-template-columns: 1fr;
   }
-  
+
+  .items-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .builds-grid {
+    grid-template-columns: 1fr;
+  }
+
   .App-header h1 {
     font-size: 2rem;
   }
 }
+
+.builds-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 24px;
+}
+

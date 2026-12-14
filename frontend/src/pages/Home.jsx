@@ -36,7 +36,7 @@ function Home() {
           ) : (
             <div className="characters-grid">
               {characters.map((character) => (
-                <CharacterCard
+                <CharacterCard key = {character.name}
                   name = {character.name}
                   image = {character.image}
                   tag1 = {character.tag1}
