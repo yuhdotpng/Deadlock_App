@@ -9,9 +9,9 @@ function Header() {
       <div className="header-content">
         <Link to="/" className="app-title">DeadLock Information App</Link>
         <nav className="nav-links">
-          <Link to="/" className="nav-link">Characters</Link>
-          <Link to="/items" className="nav-link">Items</Link>
-          <Link to="/builds" className="nav-link">Builds</Link>
+          <Link to= "/items" className="nav-link">Items</Link>
+          <Link to= "/builds" className="nav-link">Builds</Link>
+          <Link to= "/favorites" className="nav-link">Favorites</Link>
         </nav>
       </div>
     </header>
